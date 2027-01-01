@@ -1,0 +1,14 @@
+ALLOWLIST.txt
+README.md
+RELEASE.md
+SHA256SUMS
+VERIFICATION.md
+docs/.nojekyll
+docs/catalog.mjs
+docs/engine.mjs
+docs/index.html
+docs/ui.mjs
+docs/worker.mjs
+tests/browser.cjs
+tests/parity.mjs
+tests/reference.py
